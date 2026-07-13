@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NSD Verification & Authentication</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="NSD Verify home">
+        <span class="logo-mark">NSD</span>
+        <span>Verify</span>
+      </a>
+      <div class="nav-links">
+        <a href="#verify">Verify</a>
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+        <a class="button button-small" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Secure digital identity checks</p>
+        <h1>NSD verification and authentication made simple.</h1>
+        <p class="hero-text">Confirm NSD records, authenticate credentials, and reduce manual review with a fast, auditable verification experience.</p>
+        <div class="hero-actions">
+          <a class="button" href="#verify">Start verification</a>
+          <a class="button button-secondary" href="#process">See how it works</a>
+        </div>
+      </div>
+      <aside class="status-card" aria-label="Verification status summary">
+        <div class="status-card-header">
+          <span class="pulse"></span>
+          <span>Live Authentication</span>
+        </div>
+        <div class="score">98.7%</div>
+        <p>Average match confidence across verified NSD checks.</p>
+        <ul>
+          <li>Encrypted submission</li>
+          <li>Instant reference validation</li>
+          <li>Audit-ready result history</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="verify" class="panel verification-panel">
+      <div>
+        <p class="eyebrow">Verification portal</p>
+        <h2>Check an NSD record</h2>
+        <p>Enter the applicant details below to simulate an NSD verification request. The form validates required fields before producing a demo result.</p>
+      </div>
+      <form id="verificationForm" class="verification-form">
+        <label>
+          Full name
+          <input id="fullName" name="fullName" type="text" placeholder="e.g. Rajnny Kumar" required>
+        </label>
+        <label>
+          NSD ID
+          <input id="nsdId" name="nsdId" type="text" placeholder="e.g. NSD-2026-1842" pattern="[A-Za-z0-9-]{6,}" required>
+        </label>
+        <label>
+          Date of birth
+          <input id="dob" name="dob" type="date" required>
+        </label>
+        <label>
+          Authentication method
+          <select id="method" name="method" required>
+            <option value="">Select method</option>
+            <option>Document match</option>
+            <option>Biometric token</option>
+            <option>OTP challenge</option>
+          </select>
+        </label>
+        <button class="button" type="submit">Verify now</button>
+        <p id="result" class="result" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="features" class="features">
+      <article>
+        <h3>Identity assurance</h3>
+        <p>Compare submitted identity attributes against trusted NSD records and flag mismatches for review.</p>
+      </article>
+      <article>
+        <h3>Authentication controls</h3>
+        <p>Support document, biometric token, and OTP-based authentication flows for different risk levels.</p>
+      </article>
+      <article>
+        <h3>Compliance trail</h3>
+        <p>Maintain clear verification outcomes, timestamps, and reviewer notes for internal audits.</p>
+      </article>
+    </section>
+
+    <section id="process" class="process panel">
+      <p class="eyebrow">Three-step workflow</p>
+      <h2>From submission to decision</h2>
+      <div class="steps">
+        <div><span>1</span><h3>Collect</h3><p>Capture the NSD ID and identity details through a secure form.</p></div>
+        <div><span>2</span><h3>Authenticate</h3><p>Challenge the applicant with the selected authentication method.</p></div>
+        <div><span>3</span><h3>Confirm</h3><p>Return a confidence result and preserve a record for future review.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Need a production NSD verification system?</h2>
+      <p>This front-end can be connected to real NSD APIs, authentication providers, and admin dashboards.</p>
+      <a class="button" href="mailto:security@example.com">Request integration</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NSD Verify. Built for secure verification and authentication workflows.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
